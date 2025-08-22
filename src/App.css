@@ -1,0 +1,107 @@
+/* Global Styles */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: #fafafa;
+  color: #333;
+}
+
+/* Technologies Section */
+.card-cont {
+  background-color: #f9f9f9;
+  padding: 70px 20px;
+}
+
+.card-cont h1 {
+  text-align: center;
+  font-size: 34px;
+  margin-bottom: 50px;
+  font-weight: bold;
+  color: #222;
+  letter-spacing: 1px;
+}
+
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 20px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 25px 20px;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.15);
+}
+
+.card img {
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+  margin-bottom: 15px;
+  transition: transform 0.3s ease;
+}
+
+.card:hover img {
+  transform: scale(1.1);
+}
+
+.card h1 {
+  font-size: 20px;
+  margin: 12px 0;
+  color: #0077ff;
+}
+
+.card h3 {
+  font-size: 15px;
+  color: #555;
+  font-weight: normal;
+}
+
+@media (max-width: 768px) {
+  .card-cont h1 {
+    font-size: 28px;
+    margin-bottom: 40px;
+  }
+
+  .card {
+    padding: 20px 15px;
+  }
+
+  .card h1 {
+    font-size: 18px;
+  }
+
+  .card h3 {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .card-cont {
+    padding: 50px 15px;
+  }
+
+  .card-cont h1 {
+    font-size: 24px;
+  }
+
+  .card {
+    padding: 18px 12px;
+  }
+}
